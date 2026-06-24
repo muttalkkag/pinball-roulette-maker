@@ -1,0 +1,9 @@
+{
+  "name": "neon-pinball-roulette-maker-web",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Static GitHub Pages version of Pinball Roulette Maker.",
+  "scripts": {
+    "serve": "npx serve ."
+  }
+}
